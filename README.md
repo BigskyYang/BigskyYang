@@ -64,7 +64,7 @@
 
 <sub>2026.05 · 7인 팀 · SSAFY 2학기 자율 프로젝트</sub>
 
-건축주와 건축가가 설계 변경을 주고받는 웹 플랫폼입니다. 건축주가 말로 남긴 변경 요청을 도면에 반영합니다.
+설계자와 건축주를 잇는 실시간 건축 설계 통합 플랫폼입니다. 말로 남긴 변경 요청을 검증해 도면에 반영합니다.
 
 **맡은 일** LLM 변경 요청 구조화, 검증 후 도면 반영<br>
 <sub><a href="https://bigskyyang.vercel.app/projects/batang/">상세 보기</a> · SSAFY 자율 프로젝트 우수상(팀) · 코드 비공개</sub>
@@ -103,63 +103,81 @@
 - **[법인 고객 거래 위축 신호 분석](https://bigskyyang.vercel.app/projects/oneteam/)** <sub>2026.09 · 5인 팀</sub><br>분석 기획, 위축 지표 설계<br><sub>과정 내 발표</sub>
 - **[대구 정Check](https://bigskyyang.vercel.app/projects/jeongcheck/)** <sub>2026.09 · 4인 팀</sub><br>데이터 정제·결합, 상권 유형 설계, React 웹 화면<br><sub>대회 출품</sub>
 - **[BATANG](https://bigskyyang.vercel.app/projects/batang/)** <sub>2026.05 · 7인 팀</sub><br>LLM 변경 요청 구조화, 검증 후 도면 반영<br><sub>SSAFY 자율 프로젝트 우수상(팀)</sub>
-- **[빌리지](https://bigskyyang.vercel.app/projects/billage/)** <sub>2026.03 · 6인 팀</sub><br>기획·서비스 설계, Kotlin Android 화면, 발표<br><sub>완료 (배포는 팀원)</sub>
+- **[BILLAGE](https://bigskyyang.vercel.app/projects/billage/)** <sub>2026.03 · 6인 팀</sub><br>기획·서비스 설계, Kotlin Android 화면(프론트엔드 리더), 발표<br><sub>완료 (배포는 팀원)</sub>
 - **[Draft-Go](https://bigskyyang.vercel.app/projects/draftgo/)** <sub>2026.01 · 5인 팀</sub><br>React 화면, WebSocket 채팅, AI 팀 분석 기능<br><sub>완료 (배포는 팀원)</sub>
 - **[머니빈](https://bigskyyang.vercel.app/projects/moneybean/)** <sub>2025.11 · 3인 팀</sub><br>풀스택 (Django, Vue.js)<br><sub>SSAFY 1학기 관통 프로젝트 우수상(팀)</sub>
 
-<sub>SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAFY 저장소에 있어 공개하지 않고, 웹 포트폴리오에 화면과 맡은 일을 정리했습니다. AI 사주 서비스는 출시 준비 중이라 소스를 공개하지 않습니다.</sub>
+<sub>SSAFY 팀 프로젝트(BATANG, BILLAGE, Draft-Go, 머니빈)의 코드는 SSAFY 저장소에 있어 공개하지 않고, 웹 포트폴리오에 화면과 맡은 일을 정리했습니다. AI 사주 서비스는 출시 준비 중이라 소스를 공개하지 않습니다.</sub>
 
 <br>
 
 ## 기술
+<sub>프로젝트에서 직접 쓴 기술만 적었습니다. 팀원이 맡은 기술은 각 프로젝트 페이지에 따로 적었습니다.</sub>
 
-**데이터 분석**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white" alt="GeoPandas"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"> 
+**언어**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> 
 
-<details><summary>쓴 곳</summary>
+**데이터 분석·머신러닝**<br>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white" alt="GeoPandas"> <br><sub>함께 쓴 것: NumPy · Shapely · matplotlib</sub>
 
-- Python · pandas: OLFLOW 입출차 기록 정제, 정Check 격자 결합, NBTI 군집 결과 검증
-- scikit-learn · LightGBM: NBTI 7유형 비교안과 군집 결과 검증, OLFLOW 출차량 예보 비교
-- GeoPandas · 공간 데이터: 정Check 상가 점 자료를 500m 격자에 결합
-- SQL: SQLD 취득, 프로그래머스 SQL 57문제
+**LLM·생성형 AI**<br>
+<img src="https://img.shields.io/badge/LLM_API-5A6270?style=flat-square" alt="LLM API"> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> <br><sub>함께 쓴 것: instructor · 이미지 생성 AI</sub>
+
+**백엔드·데이터베이스**<br>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Django-0C4B33?style=flat-square&logo=django&logoColor=white" alt="Django"> <br><sub>함께 쓴 것: SQLite · Upstash Redis · skyfield</sub>
+
+**프론트엔드**<br>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-333333?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"> <br><sub>함께 쓴 것: Vite · Tailwind CSS · Recharts · Vitest · WebSocket</sub>
+
+**모바일**<br>
+<img src="https://img.shields.io/badge/Android-2E7D32?style=flat-square&logo=android&logoColor=white" alt="Android"> <br><sub>함께 쓴 것: Android Keystore · BiometricPrompt</sub>
+
+**배포·협업**<br>
+<img src="https://img.shields.io/badge/Vercel-333333?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub"> 
+
+<details><summary>기술별로 쓴 프로젝트</summary>
+
+- Python: OLFLOW, NBTI 영양 유형 검사, AI 사주 풀이 서비스, BATANG, 대구 정Check, 채움, 법인 고객 거래 위축 신호 분석
+- TypeScript: OLFLOW, AI 사주 풀이 서비스, 채움
+- Kotlin: BILLAGE
+- pandas: OLFLOW, NBTI 영양 유형 검사, 대구 정Check, 채움, 법인 고객 거래 위축 신호 분석
+- scikit-learn: NBTI 영양 유형 검사
+- LightGBM: OLFLOW
+- GeoPandas: 대구 정Check
+- NumPy: 법인 고객 거래 위축 신호 분석
+- Shapely: BATANG, 대구 정Check
+- matplotlib: 법인 고객 거래 위축 신호 분석
+- LLM API: OLFLOW, AI 사주 풀이 서비스, BATANG, Draft-Go, 머니빈
+- Pydantic: BATANG
+- instructor: BATANG
+- 이미지 생성 AI: AI 사주 풀이 서비스
+- FastAPI: AI 사주 풀이 서비스, BATANG
+- Django: 머니빈
+- SQLite: AI 사주 풀이 서비스
+- Upstash Redis: OLFLOW
+- skyfield: AI 사주 풀이 서비스
+- React: NBTI 영양 유형 검사, AI 사주 풀이 서비스, 대구 정Check, 채움, Draft-Go
+- Next.js: OLFLOW
+- Vue.js: 머니빈
+- Leaflet: OLFLOW, 대구 정Check
+- Vite: AI 사주 풀이 서비스, 대구 정Check, 채움
+- Tailwind CSS: OLFLOW, NBTI 영양 유형 검사
+- Recharts: OLFLOW, 대구 정Check
+- Vitest: NBTI 영양 유형 검사, 채움
+- WebSocket: Draft-Go
+- Android: BILLAGE
+- Android Keystore: BILLAGE
+- BiometricPrompt: BILLAGE
+- Vercel: OLFLOW, NBTI 영양 유형 검사
 
 </details>
 
-**서비스 개발**<br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> 
-
-<details><summary>쓴 곳</summary>
-
-- React · TypeScript: AI 사주 웹, OLFLOW 화면 3종, NBTI, 채움 시제품, Draft-Go
-- Python 백엔드: AI 사주 FastAPI 서버, 머니빈 Django
-- Vue.js: 머니빈 프론트엔드
-- Kotlin Android: 빌리지 화면, Keystore와 생체인증
-
-</details>
-
-**LLM 기능 개발**<br>
-<img src="https://img.shields.io/badge/LLM_API-5A6270?style=flat-square" alt="LLM API"> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> 
-
-<details><summary>쓴 곳</summary>
-
-- LLM API 연동: AI 사주 풀이 문장 작성, 머니빈 예·적금 상품 안내, Draft-Go 팀 분석
-- LLM 출력 구조화: BATANG 변경 요청을 Pydantic 필드로 고정, Draft-Go SWOT 형식
-- LLM 결과 검사: AI 사주 풀이 문장과 계산 결과 자동 대조
-
-</details>
-
-**도메인**
-
-<details><summary>쓴 곳</summary>
-
-- 세무·회계: 세무학 전공 (세법·회계·경제 과목)
-- 금융 데이터: iM Digital Banker Academy 은행 제공 자료 팀 과제 (반출 제한, 내용 비공개)
-
-</details>
+**세무·회계** 세무학 전공 (세법·회계·경제 과목)<br>
+**금융 데이터** iM Digital Banker Academy 은행 제공 자료 팀 과제 (반출 제한, 내용 비공개)<br>
 
 **알고리즘** 프로그래머스 115문제 (Python 58, SQL 57 · 2026.07 – 2026.11)
 
-**개발 도구** Git·GitHub, Vercel, Claude Code, Codex
+**AI 코딩 도구** Claude Code, Codex
 
 <br>
 
