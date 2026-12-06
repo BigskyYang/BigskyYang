@@ -106,6 +106,7 @@ SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAF
 - Python 백엔드: AI 사주 FastAPI 서버, 머니빈 Django
 - Vue.js: 머니빈 프론트엔드
 - Kotlin Android: 빌리지 화면, Keystore와 생체인증
+- AI 코딩 도구: Claude Code·Codex로 AI 사주 서비스와 OLFLOW를 혼자 구현
 
 **LLM 기능 개발**
 
@@ -117,8 +118,6 @@ SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAF
 
 - 세무·회계: 세무학 전공 (세법·회계·경제 과목)
 - 금융 데이터: iM 아카데미 법인 고객 패널(반출 제한 자료) 분석
-
-구현에는 Claude Code·Codex 같은 AI 코딩 도구를 씁니다. 쓸 자료와 모델, 검증 기준은 직접 정합니다.
 
 #### 이력
 
