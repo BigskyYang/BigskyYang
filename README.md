@@ -108,9 +108,9 @@
 - **[BATANG](https://bigskyyang.vercel.app/projects/batang/)** <sub>2026.05 · 7인 팀 · SSAFY 2학기 자율 프로젝트</sub><br>
   LLM 변경 요청 구조화, 검증 후 도면 반영 → SSAFY 자율 프로젝트 우수상(팀)
 - **[BILLAGE](https://bigskyyang.vercel.app/projects/billage/)** <sub>2026.03 · 6인 팀 · SSAFY 2학기 특화 프로젝트 (핀테크)</sub><br>
-  기획·서비스 설계, Kotlin Android 화면(프론트엔드 리더), 발표 → 완료 (배포는 팀원)
+  기획·서비스 설계, Kotlin Android 화면(프론트엔드 리더), 발표 → 팀 서비스 배포
 - **[Draft-Go](https://bigskyyang.vercel.app/projects/draftgo/)** <sub>2026.01 · 5인 팀 · SSAFY 2학기 공통 프로젝트</sub><br>
-  React 화면, WebSocket 채팅, AI 팀 분석 기능 → 완료 (배포는 팀원)
+  React 화면, WebSocket 채팅, AI 팀 분석 기능 → 팀 서비스 배포
 - **[머니빈](https://bigskyyang.vercel.app/projects/moneybean/)** <sub>2025.11 · 3인 팀 · SSAFY 1학기 관통 프로젝트</sub><br>
   풀스택 (Django, Vue.js) → SSAFY 1학기 관통 프로젝트 우수상(팀)
 
@@ -119,20 +119,22 @@
 ## 기술
 
 <table>
-<tr><th align="left" width="150"><sub>언어</sub></th><td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> </td></tr>
+<tr><th align="left" width="150"><sub>언어</sub></th><td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> </td></tr>
 <tr><th align="left" width="150"><sub>데이터 분석·머신러닝</sub></th><td><img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white" alt="GeoPandas"> </td></tr>
 <tr><th align="left" width="150"><sub>LLM·생성형 AI</sub></th><td><img src="https://img.shields.io/badge/LLM_API-5A6270?style=flat-square" alt="LLM API"> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> </td></tr>
-<tr><th align="left" width="150"><sub>백엔드·데이터베이스</sub></th><td><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Django-0C4B33?style=flat-square&logo=django&logoColor=white" alt="Django"> </td></tr>
+<tr><th align="left" width="150"><sub>백엔드·데이터베이스</sub></th><td><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Django-0C4B33?style=flat-square&logo=django&logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> </td></tr>
 <tr><th align="left" width="150"><sub>프론트엔드</sub></th><td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-333333?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"> </td></tr>
 <tr><th align="left" width="150"><sub>모바일</sub></th><td><img src="https://img.shields.io/badge/Android-2E7D32?style=flat-square&logo=android&logoColor=white" alt="Android"> </td></tr>
-<tr><th align="left" width="150"><sub>배포·협업</sub></th><td><img src="https://img.shields.io/badge/Vercel-333333?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"> </td></tr>
+<tr><th align="left" width="150"><sub>배포·협업</sub></th><td><img src="https://img.shields.io/badge/Vercel-333333?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"> </td></tr>
 <tr><th align="left" width="150"><sub>AI 코딩 도구</sub></th><td><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claudecode&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/OpenAI_Codex-333333?style=flat-square" alt="OpenAI Codex"> <img src="https://img.shields.io/badge/Google_Antigravity_(Gemini)-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Antigravity (Gemini)"> </td></tr>
 </table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/algo-dark.svg">
-  <img src="assets/algo-light.svg" alt="알고리즘 풀이: 프로그래머스 115문제 (Python 58, SQL 57 · 2026.07 – 2026.11)" width="420">
+  <img src="assets/algo-light.svg" alt="알고리즘 풀이: 백준 116문제, 프로그래머스 115문제, SWEA 14문제 (2025.08 – 2026.11)" width="420">
 </picture>
+
+<sub>백준·SWEA 풀이 코드: <a href="https://github.com/BigskyYang/algorithm-study/tree/master/bigsky">algorithm-study/bigsky</a></sub>
 
 ## 이력
 
