@@ -21,7 +21,7 @@
 <sub><b>맡은 일</b> 데이터 수집·분석, 예보 모델, 화면 3종</sub>
 <br>
 <sub><a href="https://bigskyyang.vercel.app/projects/olflow/">상세</a> · <a href="https://olflow.vercel.app/demo">데모 보기</a> · <a href="https://github.com/BigskyYang/olflow">저장소</a> · 코드 공개 · 데모</sub>
-<p>피크 15분 출차량 오차가 LightGBM(27.8%)보다 작은 기준선(22.1%)을 예보에 썼습니다. 가장 붐비는 30분의 공연 차량 20%가 30분 늦게 나간다고 둔 모의실험에서는 피크가 평균 7.6% 줄었습니다.</p>
+<p>피크 15분 출차량 오차가 LightGBM(27.8%)보다 작은 기준선(22.1%)을 예보에 썼습니다.</p>
 <a href="https://bigskyyang.vercel.app/projects/olflow/"><img src="assets/projects/olflow.webp" alt="OLFLOW 로비 안내 화면" width="100%"></a>
 </td>
 <td width="50%" valign="top">
@@ -32,7 +32,7 @@
 <sub><b>맡은 일</b> 팀장, 군집 결과 검증, 웹 서비스 구현·배포</sub>
 <br>
 <sub><a href="https://bigskyyang.vercel.app/projects/nbti/">상세</a> · 팀 프로젝트 · 코드·서비스 링크 비공개</sub>
-<p>팀장을 맡아 군집 배정을 서버 없이 휴대폰 브라우저에서 계산하게 만들었습니다. 팀 분석에서 유형 정보는 영양소 부족 예측을 조금 높였지만(AUC 0.600→0.632) 설문 응답 모델(0.663)보다 낮아, 예측이 아닌 생활습관 설명에 썼습니다.</p>
+<p>팀장을 맡아 군집 배정을 서버 없이 휴대폰 브라우저에서 계산하게 만들었습니다.</p>
 <a href="https://bigskyyang.vercel.app/projects/nbti/"><img src="assets/projects/nbti.webp" alt="NBTI 영양 유형 검사 화면" width="100%"></a>
 </td>
 </tr>
@@ -45,7 +45,7 @@
 <sub><b>맡은 일</b> 기획, 계산 엔진, 웹, 서버, 캐릭터 디자인 방향</sub>
 <br>
 <sub><a href="https://bigskyyang.vercel.app/projects/saju/">상세</a> · 출시 준비 중 · 소스 비공개</sub>
-<p>결론은 계산 엔진과 규칙 코드가 정하고 LLM은 문장만 쓰도록 나눴습니다. 지인과 오픈채팅방 참여자 30명 이상에게 무료로 시범 풀이를 제공하며, 텍스트 위주 PDF를 웹 화면과 그래프로 바꿔 왔습니다.</p>
+<p>결론은 계산 엔진과 규칙 코드가 정하고 LLM은 문장만 쓰도록 나눴습니다.</p>
 <a href="https://bigskyyang.vercel.app/projects/saju/"><img src="assets/projects/saju.webp" alt="가상 인물 견본으로 찍은 사주냥이 풀이 화면 3장. 풀이 표지, 여덟 글자와 스탯, 인생 그래프" width="100%"></a>
 </td>
 <td width="50%" valign="top">
@@ -56,7 +56,7 @@
 <sub><b>맡은 일</b> LLM 변경 요청 구조화, 검증 후 도면 반영</sub>
 <br>
 <sub><a href="https://bigskyyang.vercel.app/projects/batang/">상세</a> · 팀 수상 · 코드 비공개(SSAFY)</sub>
-<p>"거실에 창문 달아줘"처럼 층이 빠진 요청은 거실이 1층과 2층에 모두 있으면 어느 층인지 다시 묻고, 경계를 벗어나거나 겹치는 배치는 Shapely로 걸러 도면에 반영하는 부분을 맡았습니다. 팀은 SSAFY 2학기 자율 프로젝트 우수상을 받았습니다.</p>
+<p>"거실에 창문 달아줘"처럼 층이 빠진 요청은 거실이 1층과 2층에 모두 있으면 어느 층인지 다시 묻고, 경계를 벗어나거나 겹치는 배치는 Shapely로 걸러 도면에 반영하는 부분을 맡았습니다.</p>
 <a href="https://bigskyyang.vercel.app/projects/batang/"><img src="assets/projects/batang.webp" alt="변경 요청 처리 도식. 거실에 창문 요청, 층이 빠져 다시 묻기, 도면에서 경계와 겹침 검증" width="100%"></a>
 </td>
 </tr>
@@ -69,7 +69,7 @@
 <sub><b>맡은 일</b> 데이터 정제·결합, 상권 유형 설계, React 웹 화면</sub>
 <br>
 <sub><a href="https://bigskyyang.vercel.app/projects/jeongcheck/">상세</a> · <a href="https://youtu.be/qsHHuV-lYqg">시연 영상</a> · <a href="https://github.com/BigskyYang/daegu-jeongcheck">저장소</a> · 코드 공개 · 시연 영상</sub>
-<p>상가·인허가 자료 21만 건을 500m 격자 8,692개에 결합했습니다. 처음 만든 경쟁 압력 지표가 수요 지표와 분모가 같아 순위 상관이 0.87로 겹치자, 분모를 바꿔 0.48로 낮췄습니다.</p>
+<p>처음 만든 경쟁 압력 지표가 수요 지표와 분모가 같아 순위 상관이 0.87로 겹치자, 분모를 바꿔 0.48로 낮췄습니다.</p>
 <a href="https://bigskyyang.vercel.app/projects/jeongcheck/"><img src="assets/projects/jeongcheck.webp" alt="정Check AI 분석 계획서 화면" width="100%"></a>
 </td>
 <td width="50%" valign="top"></td>
