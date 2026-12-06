@@ -2,9 +2,8 @@
 
 데이터 분석 · AI 서비스 · 소프트웨어 개발
 
-세무학을 전공하고 SSAFY 14기에서 웹·앱 개발을 배워 우수 수료했습니다. 지금은 iM Digital Banker Academy에서 데이터 분석을 공부하고 있습니다.
-
-공공·금융 데이터를 정리하고 분석하는 일부터 웹 서비스로 만들고 필요한 곳에 LLM 기능을 붙이는 일까지 해 왔습니다. 혼자 만든 AI 사주 서비스는 지인과 오픈채팅방 참여자 30여 명에게 무료로 풀이해 주며 고쳐 가고 있습니다.
+세무학을 전공한 뒤 SSAFY 14기에서 1년 동안 웹·앱 개발을 배우며 팀 프로젝트 네 개를 했고, 우수 수료했습니다.
+지금은 iM Digital Banker Academy에서 데이터 분석을 배우며, 공공·금융 데이터를 분석해 서비스로 만드는 프로젝트를 하고 있습니다.
 
 **[웹 포트폴리오](https://bigskyyang.vercel.app)** · [PDF 포트폴리오](https://bigskyyang.vercel.app/portfolio.pdf) · bigskyyang@gmail.com
 
@@ -14,80 +13,83 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://bigskyyang.vercel.app/projects/olflow/"><img src="assets/projects/olflow.webp" alt="OLFLOW" width="100%"></a>
-<br>
+<td width="50%" valign="top">
 <b><a href="https://bigskyyang.vercel.app/projects/olflow/">OLFLOW</a></b>
 <br>
 <sub>2026.11 – 12 · 개인 · 한국체육산업개발 공공데이터 활용 경진대회 출품</sub>
-<p>공연이 끝나면 관객 차량이 같은 출구로 몰립니다. 올림픽공원 입출차 기록으로 출구별 출차량을 예보하고, 로비·운영자·모바일 화면으로 출구와 출발 시각을 나눠 안내합니다.</p>
-<sub><b>맡은 일</b> 데이터 수집·분석, 예보 모델, 화면 3종 · 코드 공개 · 데모</sub>
+<br>
+<sub><b>맡은 일</b> 데이터 수집·분석, 예보 모델, 화면 3종</sub>
+<br>
+<sub><a href="https://bigskyyang.vercel.app/projects/olflow/">상세</a> · <a href="https://olflow.vercel.app/demo">데모 보기</a> · <a href="https://github.com/BigskyYang/olflow">저장소</a> · 코드 공개 · 데모</sub>
+<p>피크 15분 출차량 오차가 LightGBM(27.8%)보다 작은 기준선(22.1%)을 예보에 썼습니다. 가장 붐비는 30분의 공연 차량 20%가 30분 늦게 나간다고 둔 모의실험에서는 피크가 평균 7.6% 줄었습니다.</p>
+<a href="https://bigskyyang.vercel.app/projects/olflow/"><img src="assets/projects/olflow.webp" alt="OLFLOW 로비 안내 화면" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://bigskyyang.vercel.app/projects/nbti/">NBTI 영양 유형 검사</a></b>
+<br>
+<sub>2026.10 – 11 · 5인 팀 (팀장) · iM Digital Banker Academy 팀 프로젝트</sub>
+<br>
+<sub><b>맡은 일</b> 팀장, 군집 결과 검증, 웹 서비스 구현·배포</sub>
+<br>
+<sub><a href="https://bigskyyang.vercel.app/projects/nbti/">상세</a> · 팀 프로젝트 · 코드·서비스 링크 비공개</sub>
+<p>팀장을 맡아 군집 배정을 서버 없이 휴대폰 브라우저에서 계산하게 만들었습니다. 팀 분석에서 유형 정보는 영양소 부족 예측을 조금 높였지만(AUC 0.600→0.632) 설문 응답 모델(0.663)보다 낮아, 예측이 아닌 생활습관 설명에 썼습니다.</p>
+<a href="https://bigskyyang.vercel.app/projects/nbti/"><img src="assets/projects/nbti.webp" alt="NBTI 영양 유형 검사 화면" width="100%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bigskyyang.vercel.app/projects/nbti/"><img src="assets/projects/nbti.webp" alt="NBTI 영양 유형 검사" width="100%"></a>
-<br>
-<b><a href="https://bigskyyang.vercel.app/projects/nbti/">NBTI 영양 유형 검사</a></b> (Matchum)
-<br>
-<sub>2026.10 – 11 · 5인 팀 (팀장) · iM Digital Banker Academy 팀 프로젝트</sub>
-<p>국민건강영양조사 자료로 생활습관 유형 12가지를 만들고, 유형별로 부족하기 쉬운 영양소를 참고 정보로 보여 주는 웹 서비스. 팀장을 맡았습니다.</p>
-<sub><b>맡은 일</b> 팀장, 군집 결과 검증, 웹 서비스 구현·배포</sub>
-<br>
-<sub>코드 공개 · 배포 중 · <a href="https://github.com/BigskyYang/Matchum">저장소</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://bigskyyang.vercel.app/projects/saju/"><img src="assets/projects/saju.webp" alt="AI 사주 풀이 서비스" width="100%"></a>
-<br>
 <b><a href="https://bigskyyang.vercel.app/projects/saju/">AI 사주 풀이 서비스</a></b> (사주냥이)
 <br>
 <sub>2026 하반기 – 진행 중 · 개인 · 자체 서비스 개발</sub>
-<p>생년월일시로 사주를 계산하고, 해석은 규칙 코드가, 문장은 LLM이 맡는 풀이 서비스. 지인과 오픈채팅방 참여자 30여 명에게 무료로 풀이해 주며 고쳤습니다.</p>
+<br>
 <sub><b>맡은 일</b> 기획, 계산 엔진, 웹, 서버, 캐릭터 디자인 방향</sub>
 <br>
-<sub>출시 준비 중 · 소스 비공개</sub>
+<sub><a href="https://bigskyyang.vercel.app/projects/saju/">상세</a> · 출시 준비 중 · 소스 비공개</sub>
+<p>결론은 계산 엔진과 규칙 코드가 정하고 LLM은 문장만 쓰도록 나눴습니다. 지인과 오픈채팅방 참여자 30명 이상에게 무료로 시범 풀이를 제공하며, 텍스트 위주 PDF를 웹 화면과 그래프로 바꿔 왔습니다.</p>
+<a href="https://bigskyyang.vercel.app/projects/saju/"><img src="assets/projects/saju.webp" alt="가상 인물 견본으로 찍은 사주냥이 풀이 화면 3장. 풀이 표지, 여덟 글자와 스탯, 인생 그래프" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://bigskyyang.vercel.app/projects/batang/">BATANG</a></b>
+<br>
+<sub>2026.05 · 7인 팀 · SSAFY 2학기 자율 프로젝트</sub>
+<br>
+<sub><b>맡은 일</b> LLM 변경 요청 구조화, 검증 후 도면 반영</sub>
+<br>
+<sub><a href="https://bigskyyang.vercel.app/projects/batang/">상세</a> · 팀 수상 · 코드 비공개(SSAFY)</sub>
+<p>"거실에 창문 달아줘"처럼 층이 빠진 요청은 거실이 1층과 2층에 모두 있으면 어느 층인지 다시 묻고, 경계를 벗어나거나 겹치는 배치는 Shapely로 걸러 도면에 반영하는 부분을 맡았습니다. 팀은 SSAFY 2학기 자율 프로젝트 우수상을 받았습니다.</p>
+<a href="https://bigskyyang.vercel.app/projects/batang/"><img src="assets/projects/batang.webp" alt="변경 요청 처리 도식. 거실에 창문 요청, 층이 빠져 다시 묻기, 도면에서 경계와 겹침 검증" width="100%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bigskyyang.vercel.app/projects/batang/"><img src="assets/projects/batang.webp" alt="BATANG" width="100%"></a>
-<br>
-<b><a href="https://bigskyyang.vercel.app/projects/batang/">BATANG</a></b>
-<br>
-<sub>2026.05 · 7인 팀 · SSAFY 2학기 자율 프로젝트</sub>
-<p>건축가와 건축주를 잇는 설계 소통 플랫폼. 말로 들어온 변경 요청을 LLM으로 구조화하고 검증해 도면에 반영하는 부분을 맡았습니다.</p>
-<sub><b>맡은 일</b> LLM 변경 요청 구조화, 검증 후 도면 반영</sub>
-<br>
-<sub>팀 수상 · 코드 비공개(SSAFY)</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://bigskyyang.vercel.app/projects/jeongcheck/"><img src="assets/projects/jeongcheck.webp" alt="대구 정Check" width="100%"></a>
-<br>
 <b><a href="https://bigskyyang.vercel.app/projects/jeongcheck/">대구 정Check</a></b>
 <br>
 <sub>2026.09 · 4인 팀 · 2026 AI Blockchain Challenge in Daegu 출품</sub>
-<p>상가 자료 21만 건을 500m 격자에 결합해 상권 유형을 나누고, AI 정책 검토 시제품의 지도·결과 화면을 만들었습니다.</p>
+<br>
 <sub><b>맡은 일</b> 데이터 정제·결합, 상권 유형 설계, React 웹 화면</sub>
 <br>
-<sub>코드 공개 · 시연 영상 · <a href="https://github.com/BigskyYang/daegu-jeongcheck">저장소</a></sub>
+<sub><a href="https://bigskyyang.vercel.app/projects/jeongcheck/">상세</a> · <a href="https://youtu.be/qsHHuV-lYqg">시연 영상</a> · <a href="https://github.com/BigskyYang/daegu-jeongcheck">저장소</a> · 코드 공개 · 시연 영상</sub>
+<p>상가·인허가 자료 21만 건을 500m 격자 8,692개에 결합했습니다. 처음 만든 경쟁 압력 지표가 수요 지표와 분모가 같아 순위 상관이 0.87로 겹치자, 분모를 바꿔 0.48로 낮췄습니다.</p>
+<a href="https://bigskyyang.vercel.app/projects/jeongcheck/"><img src="assets/projects/jeongcheck.webp" alt="정Check AI 분석 계획서 화면" width="100%"></a>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
 #### 전체 프로젝트
 
-| 기간 | 프로젝트 | 구분 | 인원 | 결과 |
-|---|---|---|---|---|
-| 2026 하반기 – 진행 중 | [AI 사주 풀이 서비스](https://bigskyyang.vercel.app/projects/saju/) | 자체 서비스 개발 | 개인 | 무료 시범 풀이 30여 명, 정식 출시 전 |
-| 2026.11 – 12 | [OLFLOW](https://bigskyyang.vercel.app/projects/olflow/) | 한국체육산업개발 공공데이터 활용 경진대회 출품 | 개인 | 대회 출품 |
-| 2026.11 | [채움](https://bigskyyang.vercel.app/projects/chaeum/) | 대구 로컬 AI 그라운드 출품 | 3인 팀 | 대회 출품 |
-| 2026.10 – 11 | [NBTI 영양 유형 검사](https://bigskyyang.vercel.app/projects/nbti/) | iM Digital Banker Academy 팀 프로젝트 | 5인 팀 (팀장) | 배포 (matchum.vercel.app) |
-| 2026.09 – 10 | [법인 고객 거래 위축 신호 분석](https://bigskyyang.vercel.app/projects/oneteam/) | iM Digital Banker Academy 팀 프로젝트 · 은행 제공 반출 제한 자료 | 5인 팀 | 과정 내 발표 |
-| 2026.09 | [대구 정Check](https://bigskyyang.vercel.app/projects/jeongcheck/) | 2026 AI Blockchain Challenge in Daegu 출품 | 4인 팀 | 대회 출품 |
-| 2026.05 | [BATANG](https://bigskyyang.vercel.app/projects/batang/) | SSAFY 2학기 자율 프로젝트 | 7인 팀 | 2학기 자율 프로젝트 우수상 (팀) |
-| 2026.03 – 04 | [빌리지](https://bigskyyang.vercel.app/projects/billage/) | SSAFY 2학기 특화 프로젝트 (핀테크) | 6인 팀 | 완료 (배포는 팀원) |
-| 2026.01 – 02 | [Draft-Go](https://bigskyyang.vercel.app/projects/draftgo/) | SSAFY 2학기 공통 프로젝트 | 5인 팀 | 완료 (배포는 팀원) |
-| 2025.11 – 12 | [머니빈](https://bigskyyang.vercel.app/projects/moneybean/) | SSAFY 1학기 관통 프로젝트 | 3인 팀 | 1학기 관통 프로젝트 우수상 (팀) |
+| 기간 · 인원 | 프로젝트 · 맡은 일 | 결과 |
+|---|---|---|
+| 2026 –<br><sub>개인</sub> | [AI 사주 풀이 서비스](https://bigskyyang.vercel.app/projects/saju/)<br><sub>기획, 계산 엔진, 웹, 서버, 캐릭터 디자인 방향</sub> | 무료 시범 풀이 30명 이상 제공, 정식 출시 전 |
+| 2026.12<br><sub>개인</sub> | [OLFLOW](https://bigskyyang.vercel.app/projects/olflow/)<br><sub>데이터 수집·분석, 예보 모델, 화면 3종</sub> | 대회 출품 |
+| 2026.11<br><sub>3인 팀</sub> | [채움](https://bigskyyang.vercel.app/projects/chaeum/)<br><sub>기획·총괄, 화면 시제품, 자료 수집·분석</sub> | 대회 출품 |
+| 2026.10<br><sub>5인 팀 (팀장)</sub> | [NBTI 영양 유형 검사](https://bigskyyang.vercel.app/projects/nbti/)<br><sub>팀장, 군집 결과 검증, 웹 서비스 구현·배포</sub> | 팀 서비스 배포 |
+| 2026.09<br><sub>5인 팀</sub> | [법인 고객 거래 위축 신호 분석](https://bigskyyang.vercel.app/projects/oneteam/)<br><sub>분석 기획, 위축 지표 설계</sub> | 과정 내 발표 |
+| 2026.09<br><sub>4인 팀</sub> | [대구 정Check](https://bigskyyang.vercel.app/projects/jeongcheck/)<br><sub>데이터 정제·결합, 상권 유형 설계, React 웹 화면</sub> | 대회 출품 |
+| 2026.05<br><sub>7인 팀</sub> | [BATANG](https://bigskyyang.vercel.app/projects/batang/)<br><sub>LLM 변경 요청 구조화, 검증 후 도면 반영</sub> | 2학기 자율 프로젝트 우수상 (팀) |
+| 2026.03<br><sub>6인 팀</sub> | [빌리지](https://bigskyyang.vercel.app/projects/billage/)<br><sub>기획·서비스 설계, Kotlin Android 화면, 발표</sub> | 완료 (배포는 팀원) |
+| 2026.01<br><sub>5인 팀</sub> | [Draft-Go](https://bigskyyang.vercel.app/projects/draftgo/)<br><sub>React 화면, WebSocket 채팅, AI 팀 분석 기능</sub> | 완료 (배포는 팀원) |
+| 2025.11<br><sub>3인 팀</sub> | [머니빈](https://bigskyyang.vercel.app/projects/moneybean/)<br><sub>풀스택 (Django, Vue.js)</sub> | 1학기 관통 프로젝트 우수상 (팀) |
 
 SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAFY 저장소에 있어 공개하지 않고, 웹 포트폴리오에 화면과 맡은 일을 정리했습니다. AI 사주 서비스는 출시 준비 중이라 소스를 공개하지 않습니다.
 
@@ -95,7 +97,7 @@ SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAF
 
 **데이터 분석**
 
-- Python · pandas: OLFLOW 입출차 기록 정제, 정Check 격자 결합, 법인 고객 패널 분석
+- Python · pandas: OLFLOW 입출차 기록 정제, 정Check 격자 결합, NBTI 군집 결과 검증
 - scikit-learn · LightGBM: NBTI 군집·예측 모델, OLFLOW 출차량 예보 비교
 - GeoPandas · 공간 데이터: 정Check 상가 점 자료를 500m 격자에 결합
 - SQL: SQLD 취득, 프로그래머스 SQL 57문제
@@ -106,7 +108,6 @@ SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAF
 - Python 백엔드: AI 사주 FastAPI 서버, 머니빈 Django
 - Vue.js: 머니빈 프론트엔드
 - Kotlin Android: 빌리지 화면, Keystore와 생체인증
-- AI 코딩 도구: Claude Code·Codex로 AI 사주 서비스와 OLFLOW를 혼자 구현
 
 **LLM 기능 개발**
 
@@ -117,7 +118,9 @@ SSAFY 팀 프로젝트(BATANG, 빌리지, Draft-Go, 머니빈)의 코드는 SSAF
 **도메인**
 
 - 세무·회계: 세무학 전공 (세법·회계·경제 과목)
-- 금융 데이터: iM 아카데미 법인 고객 패널(반출 제한 자료) 분석
+- 금융 데이터: iM 아카데미 은행 제공 자료 팀 과제 (반출 제한, 내용 비공개)
+
+**개발 도구** Git·GitHub, Vercel, Claude Code, Codex
 
 #### 이력
 
