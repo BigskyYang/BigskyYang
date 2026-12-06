@@ -86,7 +86,7 @@
 <p>마을 협동조합의 보고 서류 부담을 줄이는 AI 서류비서를 기획했습니다. AI가 제출 서식을 먼저 읽어 평소에 물을 것을 정하고, 한 번의 기록으로 기관마다 다른 보고서 초안을 만듭니다.</p>
 <p><b>AI·AX 기획 · 문제 발굴부터 제안까지</b><br>법정 보고 기한과 기관별 서식을 조사하고 현장 의견을 반영해, AI·프로그램·사람이 맡을 일을 나눈 서비스를 제안했습니다. 2026.11 제출, 예선 결과 발표 전입니다.</p>
 <p><sub><b>맡은 일</b> 기획·총괄, 화면 시제품, 자료 수집·분석<br>
-<a href="https://bigskyyang.vercel.app/projects/chaeum/">상세 보기</a> · <a href="https://bigskyyang.vercel.app/demo/chaeum.html">시제품 눌러 보기</a> · <a href="https://github.com/BigskyYang/chaeum-daegu">저장소</a></sub></p>
+<a href="https://bigskyyang.vercel.app/projects/chaeum/">상세 보기</a> · <a href="https://bigskyyang.vercel.app/demo/chaeum.html">시제품 눌러 보기</a></sub></p>
 </td>
 </tr>
 </table>
